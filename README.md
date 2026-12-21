@@ -1,4 +1,6 @@
 # 🧮 Algorithms
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Language: C](https://img.shields.io/badge/Language-C-blue.svg)
 ### (Fundamental Algorithm Implementations & Analysis)
 
 A curated collection of fundamental algorithm implementations in C. This repository serves as both a personal practice log and a quick reference for classic computer science algorithms.
